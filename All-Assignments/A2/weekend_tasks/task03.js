@@ -1,0 +1,12 @@
+const { menu, user } = require("./data");
+const { name, price } = menu[0];
+console.log(name, price);
+const req = { params: { id: "m5" }, query: { category: "Mains" }, body: { email: "a@b.com", password: "123" } };
+const { id } = req.params;
+const { category } = req.query;
+const { email, password } = req.body;
+console.log(id, category, email, password);
+const updated = { ...menu[0], price: 1600 };
+console.log(menu[0], updated);
+const { password: _removed, ...safeUser } = user;
+console.log(safeUser);

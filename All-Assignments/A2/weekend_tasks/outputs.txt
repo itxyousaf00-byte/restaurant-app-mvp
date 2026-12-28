@@ -1,0 +1,233 @@
+=== task01.js ===
+1160
+1160
+450
+Rs. 500
+PKR 500
+=== task03.js ===
+Chicken Karahi 1450
+m5 Mains a@b.com 123
+{
+  _id: 'm1',
+  name: 'Chicken Karahi',
+  price: 1450,
+  category: 'Mains',
+  available: true
+} {
+  _id: 'm1',
+  name: 'Chicken Karahi',
+  price: 1600,
+  category: 'Mains',
+  available: true
+}
+{
+  _id: 'u7',
+  name: 'Ali',
+  email: 'ali@test.com',
+  role: 'customer',
+  address: null
+}
+=== task04.js ===
+[
+  {
+    _id: 'm1',
+    name: 'Chicken Karahi',
+    price: 1450,
+    category: 'Mains',
+    available: false
+  },
+  {
+    _id: 'm2',
+    name: 'Daal Makhni',
+    price: 650,
+    category: 'Mains',
+    available: false
+  },
+  {
+    _id: 'm3',
+    name: 'Raita',
+    price: 150,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm4',
+    name: 'Naan',
+    price: 60,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm5',
+    name: 'Mutton Pulao',
+    price: 2200,
+    category: 'Mains',
+    available: true
+  },
+  {
+    _id: 'm6',
+    name: 'Kheer',
+    price: 300,
+    category: 'Desserts',
+    available: false
+  }
+]
+[
+  {
+    _id: 'm1',
+    name: 'Chicken Karahi',
+    price: 1450,
+    category: 'Mains',
+    available: true
+  },
+  {
+    _id: 'm2',
+    name: 'Daal Makhni',
+    price: 650,
+    category: 'Mains',
+    available: false
+  },
+  {
+    _id: 'm3',
+    name: 'Raita',
+    price: 150,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm4',
+    name: 'Naan',
+    price: 60,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm5',
+    name: 'Mutton Pulao',
+    price: 2200,
+    category: 'Mains',
+    available: true
+  },
+  {
+    _id: 'm6',
+    name: 'Kheer',
+    price: 300,
+    category: 'Desserts',
+    available: false
+  }
+]
+=== task05.js ===
+[
+  'Chicken Karahi',
+  'Daal Makhni',
+  'Raita',
+  'Naan',
+  'Mutton Pulao',
+  'Kheer'
+]
+[
+  {
+    _id: 'm1',
+    name: 'Chicken Karahi',
+    price: 1450,
+    category: 'Mains',
+    available: true
+  },
+  {
+    _id: 'm3',
+    name: 'Raita',
+    price: 150,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm4',
+    name: 'Naan',
+    price: 60,
+    category: 'Sides',
+    available: true
+  },
+  {
+    _id: 'm5',
+    name: 'Mutton Pulao',
+    price: 2200,
+    category: 'Mains',
+    available: true
+  }
+]
+{
+  _id: 'm5',
+  name: 'Mutton Pulao',
+  price: 2200,
+  category: 'Mains',
+  available: true
+}
+undefined
+true
+[ 'Chicken Karahi', 'Mutton Pulao' ]
+Chicken Karahi: Rs. 1450
+Daal Makhni: Rs. 650
+Raita: Rs. 150
+Naan: Rs. 60
+Mutton Pulao: Rs. 2200
+Kheer: Rs. 300
+=== task06.js ===
+Total: 3590
+With 16% tax: 4164.40
+=== task07.js ===
+http://192.168.1.15:5000/api/menu/m3
+Chicken Karahi Add to cart
+Daal Makhni Unavailable
+Raita Add to cart
+Naan Add to cart
+Mutton Pulao Add to cart
+Kheer Unavailable
+undefined
+Cannot read properties of null (reading 'city')
+0
+1
+none
+none
+=== task08.js ===
+true false true false true
+true false true false
+true false
+=== task09.js ===
+Rs. 1160
+=== task10.js ===
+{"tableNo":4,"items":[{"menuItem":"m1","qty":2}],"createdAt":"2026-10-14T09:00:00.000Z"}
+string 2
+{ name: 'Raita' }
+=== task11.js ===
+A
+D
+F
+C
+E
+B
+=== task12.js ===
+6
+Hide spinner
+Server not reachable
+Hide spinner
+=== task13.js ===
+6
+Hide spinner
+Server not reachable
+Hide spinner
+=== task15.js ===
+one by one: 5.006s
+together: 3.002s
+menu orders
+=== task16.js ===
+Checking order status... 1
+Checking order status... 2
+Checking order status... 3
+Checking order status... 4
+Order Ready
+=== task19.js ===
+6701c4 Ready
+=== task20.js ===
+201 success
+404 client error
+500 server error

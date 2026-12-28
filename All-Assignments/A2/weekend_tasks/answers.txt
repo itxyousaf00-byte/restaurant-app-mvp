@@ -1,0 +1,68 @@
+Muhammad Yousaf - 8126 - Islamabad
+
+Task 2
+placeOrder(cart) runs immediately while the screen renders, not when the button is pressed; onPress gets its return value.
+Correct: <Button title="Order" onPress={() => placeOrder(cart)} />
+
+Task 9
+import useApi, { BASE_URL, request } from "./client";
+Wrong line: import { useApi } from "./client", because useApi is a default export.
+
+Task 11 (slow operations in A2)
+1. Fetching the menu from the server
+2. Sending an order to the server
+3. Reading and writing the database
+
+Task 14
+1. await is used in a function that is not async.
+2. res.json() returns a promise, so it needs await.
+3. No error handling, so the spinner never stops if the request fails.
+async function loadOrders() {
+  try {
+    const res = await fetch(`${BASE_URL}/api/orders/my`);
+    if (!res.ok) throw new Error("Request failed");
+    const data = await res.json();
+    setOrders(data);
+  } catch (err) {
+    console.log(err.message);
+  } finally {
+    setLoading(false);
+  }
+}
+
+Task 15
+One by one takes about 5 s because the times add up; together takes about 3 s, the time of the slowest one.
+
+Task 16
+If the interval is not cleared, the app keeps polling after the user leaves, wasting battery and data.
+
+Task 17
+Method: PATCH   Path: /api/orders/6701c4/status
+PATCH /api/orders/6701c4/status HTTP/1.1
+Headers:
+Content-Type: application/json
+Authorization: Bearer <token>
+
+Body:
+{ "status": "Cancelled" }
+
+Response status line: HTTP/1.1 200 OK
+Header: Content-Type: application/json
+Body: { "_id": "6701c4", "status": "Cancelled" }
+
+Task 18 (method, path, success code)
+GET /api/menu - 200
+DELETE /api/menu/m3 - 204
+PATCH /api/menu/m1 with body { "price": 1600 } - 200
+GET /api/orders/6701c4 - 200
+POST /api/reservations - 201
+PATCH /api/orders/6701c4/status - 200
+
+Task 19
+GET /api/menu/:id - id from req.params
+GET /api/menu - category and search from req.query
+PATCH /api/orders/:id/status - id from req.params, status from req.body
+POST /api/reservations - tableNo and time from req.body, Authorization from req.headers
+
+Task 20
+1: 200, 2: 201, 3: 409, 4: 400, 5: 401, 6: 403, 7: 404, 8: 409, 9: 500, 10: 401, 11: 200, 12: 400
