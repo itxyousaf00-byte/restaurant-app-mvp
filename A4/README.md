@@ -8,7 +8,7 @@ City: Islamabad
 - Freelancer.com: https://www.freelancer.com/u/Yousuffff
 - Upwork: https://www.upwork.com/freelancers/~01c5726ea7abe7f36d
 - PeoplePerHour: https://www.peopleperhour.com/freelancer/muhammad-yousaf-zvamymwx
-- Fiverr (used in place of Truelancer, instructor approval needed): https://www.fiverr.com/dxlworker
+- Fiverr (used instead of Truelancer): https://www.fiverr.com/dxlworker
 
 ## Status (work in progress)
 - [ ] Profiles updated with app developer title, skills, bio and GitHub link
@@ -17,3 +17,9 @@ City: Islamabad
 - [ ] A3 app added to all four portfolios, with screenshots
 - [ ] 20 proposals sent, with screenshots
 - [ ] Send log filled: [send-log.md](send-log.md)
+
+## Folders
+- [Profile screenshots](screenshots/profiles)
+- [Portfolio screenshots](screenshots/portfolio)
+- [Proposal screenshots](screenshots/proposals)
+- [Client permission](../permission)
