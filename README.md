@@ -16,8 +16,8 @@
 >
 > [Open folder →](https://github.com/itxyousaf00-byte/restaurant-app-mvp/tree/main/All-Assignments/A1)
 
-### 02 · Weekend Practice Tasks
-> JavaScript task files and written answers.
+### 02 · Server, Database and Practice Tasks
+> Express and MongoDB server code and JavaScript tasks.
 >
 > [Open folder →](https://github.com/itxyousaf00-byte/restaurant-app-mvp/tree/main/All-Assignments/A2)
 

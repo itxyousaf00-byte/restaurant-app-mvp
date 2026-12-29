@@ -1,3 +1,4 @@
 # Assignment 2
 
-Weekend practice tasks: [weekend_tasks](weekend_tasks). Run a file with `node task01.js`.
+- [Backend: Express and MongoDB server](backend)
+- [Weekend practice tasks](weekend_tasks) - run a file with `node task01.js`
