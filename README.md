@@ -30,3 +30,12 @@
 > Profile links and send log. **In progress.**
 >
 > [Open folder →](https://github.com/itxyousaf00-byte/restaurant-app-mvp/tree/main/All-Assignments/A4)
+
+---
+
+### App preview
+[Watch the demo video](All-Assignments/A1/demo/demo.mp4)
+
+| Menu | Cart | Reservation | Order summary |
+|---|---|---|---|
+| ![Menu](All-Assignments/A1/screenshots/menu.jpg) | ![Cart](All-Assignments/A1/screenshots/cart.jpg) | ![Reservation](All-Assignments/A1/screenshots/reservation.jpg) | ![Order summary](All-Assignments/A1/screenshots/order-summary.jpg) |

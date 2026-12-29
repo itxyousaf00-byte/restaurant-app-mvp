@@ -44,3 +44,12 @@ Still needed for Assignment 3:
 - [ ] Shah G Foods menu and the feature promised in the pitch
 - [ ] Expo link or APK
 - [ ] Owner feedback
+
+## Sample app screenshots and video
+These show our sample app from Assignment 1, not the Shah G Foods version.
+
+[Watch the video](demo/demo.mp4)
+
+| Menu | Cart | Reservation | Order summary |
+|---|---|---|---|
+| ![Menu](screenshots/menu.jpg) | ![Cart](screenshots/cart.jpg) | ![Reservation](screenshots/reservation.jpg) | ![Order summary](screenshots/order-summary.jpg) |
