@@ -13,7 +13,7 @@ City: Islamabad
 ## Status (work in progress)
 - [ ] Profiles updated with app developer title, skills, bio and GitHub link
 - [ ] Screenshots of four profiles
-- [ ] Written permission from the A3 business owner (in `permission/`)
+- [ ] Written permission from the A3 business owner
 - [ ] A3 app added to all four portfolios, with screenshots
 - [ ] 20 proposals sent, with screenshots
 - [ ] Send log filled: [send-log.md](send-log.md)
@@ -22,4 +22,3 @@ City: Islamabad
 - [Profile screenshots](screenshots/profiles)
 - [Portfolio screenshots](screenshots/portfolio)
 - [Proposal screenshots](screenshots/proposals)
-- [Client permission](../permission)
