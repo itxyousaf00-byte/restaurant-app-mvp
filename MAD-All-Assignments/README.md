@@ -12,7 +12,7 @@
 ---
 
 ### 01 · Restaurant App MVP
-> App code, SRS and five UML diagrams.
+> App code, SRS, five UML diagrams, screenshots and demo video.
 >
 > [Open folder →](https://github.com/itxyousaf00-byte/restaurant-app-mvp/tree/main/All-Assignments/A1)
 

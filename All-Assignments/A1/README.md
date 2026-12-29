@@ -52,8 +52,14 @@ Context is suitable for authentication, theme, cart and order state because thes
 | CLEAR_CART | items present | empty cart |
 
 ## Demo video
-Record the complete flow in Expo Go (maximum 3 minutes) and paste the link here before submission:
-`[PASTE YOUR GOOGLE DRIVE / YOUTUBE UNLISTED LINK HERE]`
+[Watch the demo](demo/demo.mp4)
+
+## Screenshots
+| Menu | Cart | Reservation | Order summary |
+|---|---|---|---|
+| ![Menu](screenshots/menu.jpg) | ![Cart](screenshots/cart.jpg) | ![Reservation](screenshots/reservation.jpg) | ![Order summary](screenshots/order-summary.jpg) |
+
+![Order summary on web](screenshots/order-summary-web.jpg)
 
 ## Important
 This is a frontend-only prototype. No backend, real payment gateway, push notification service, or external API is required.
